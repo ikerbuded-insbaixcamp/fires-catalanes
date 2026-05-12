@@ -1,0 +1,107 @@
+:root {
+  --primary: #0f172a;       
+  --accent: #f59e0b;        
+  --bg-body: #f8fafc;       
+  --text-main: #1e293b;
+  --sidebar-bg: #ffffff;
+}
+
+body {
+  background-color: var(--bg-body);
+  font-family: 'Inter', sans-serif;
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .logo {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Sidebar con scroll independiente en Desktop */
+aside {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+aside::-webkit-scrollbar {
+  width: 4px;
+}
+
+aside::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+/* Utilidades de bordes y pesos */
+.rounded-4 { border-radius: 1.25rem !important; }
+.fw-800 { font-weight: 800; }
+.fw-600 { font-weight: 600; }
+.bg-primary-subtle { background-color: #e2e8f0 !important; }
+.leading-relaxed { line-height: 1.625; }
+
+/* Tarjetas */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05) !important;
+}
+
+/* Dropdown de móvil */
+.dropdown-toggle::after {
+  display: none; /* Quitamos la flecha por defecto de bootstrap */
+}
+
+.dropdown-item:active {
+  background-color: var(--primary);
+}
+
+/* Scroll horizontal Favoritos */
+.custom-scrollbar {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding-bottom: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .display-5 {
+    font-size: 1.8rem !important;
+  }
+  
+  .container-fluid {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  /* Ajuste para que el main no tenga márgenes excesivos en móvil */
+  main {
+    padding: 10px !important;
+  }
+}
+
+/* Animaciones */
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.border-dashed {
+  border: 2px dashed #e2e8f0;
+}

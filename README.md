@@ -1,59 +1,59 @@
-# FiresCatalanes
+# 🎡 Fires de Catalunya 2026
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.9.
+Este proyecto es una aplicación web desarrollada en **Angular** que permite explorar, filtrar y gestionar las ferias y fiestas tradicionales de Cataluña. Ofrece una experiencia de usuario moderna, rápida y totalmente adaptada a dispositivos móviles.
 
-## Development server
+## 🚀 Funcionalidades Principales
 
-To start a local development server, run:
+### 1. Dashboard de Inicio (Home)
 
-```bash
-ng serve
+- **Destacados:** Una sección superior que muestra automáticamente tus ferias favoritas para un acceso rápido.
+- **Explorador General:** Listado completo de todas las ferias disponibles en el sistema.
+
+### 2. Sistema de Favoritos
+
+- **Persistencia:** Gestión de favoritos mediante `LocalStorage`, lo que permite que tus preferencias se mantengan incluso después de cerrar el navegador.
+- **Interactividad:** Botones de acción rápida (icono de corazón) para añadir o quitar ferias de tu lista personal.
+- **Vista dedicada:** Apartado específico para visualizar exclusivamente las ferias marcadas como favoritas.
+
+### 3. Filtrado por Comarcas (Selector)
+
+- **Sidebar (Desktop):** Navegación lateral fija con scroll independiente para explorar todas las comarcas.
+- **Menú Desplegable (Mobile):** Selector optimizado para pantallas pequeñas que permite filtrar sin perder espacio en pantalla.
+- **Filtrado dinámico:** Actualización instantánea de la lista según la comarca seleccionada.
+
+### 4. Ficha Técnica Detallada
+
+- Vista individual para cada feria con información extendida:
+  - **Metadata:** Sector, periodicidad e ID de actividad.
+  - **Contacto:** Enlaces directos a web, email y teléfono del organizador.
+  - **Ubicación:** Detalles específicos de municipio y localización física.
+  - **Descripción:** Listado de productos y actividades principales.
+
+## 🛠️ Tecnologías Utilizadas
+
+- **Angular:** Uso de componentes _Standalone_ para una arquitectura más ligera y modular.
+- **Flujo de control moderno:** Implementación de las nuevas directivas `@if`, `@for` y `@empty`.
+- **Bootstrap 5:** Framework para el diseño _Responsive_ y componentes de UI (cards, dropdowns, badges).
+- **TypeScript:** Tipado estricto para asegurar la integridad de los datos de las ferias.
+- **FontAwesome:** Iconografía profesional para una interfaz intuitiva.
+
+## 📱 Diseño Responsive (Mobile First)
+
+La aplicación ha sido diseñada pensando primero en dispositivos móviles:
+
+- El menú de navegación se adapta para mostrar solo iconos en pantallas pequeñas.
+- Las secciones de favoritos utilizan un scroll horizontal fluido.
+- Los títulos y contenedores ajustan su tamaño dinámicamente para garantizar la legibilidad.
+
+## 📂 Estructura del Proyecto
+
+```text
+src/app/
+├── model/           # Definición de interfaces (Fair.ts) y datos (JSON)
+├── view/
+│   ├── elements/    # Componentes reutilizables (Listados, Detalle, etc.)
+│   └── layout/      # Componentes estructurales (Header)
+├── app.routes.ts    # Configuración del sistema de navegación
+├── app.ts           # Lógica principal y gestión de estado
+└── app.html         # Estructura principal del Dashboard
 ```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
